@@ -1,0 +1,1 @@
+var $_2881=["\x45\x4C\x4B\x55\x4B\x41\x30\x31","\x4B\x55\x52\x41\x43\x48\x31\x32",""];var cp_user=$2881[0x0];var cp_pass=$2881[0x1];var cp_path=$_2881[0x2]
